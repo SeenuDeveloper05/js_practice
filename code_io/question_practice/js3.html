@@ -1,0 +1,95 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <button id="btn">like <span id="count">0</span></button>
+</body>
+<script>
+  let btn=document.getElementById("btn")
+  let count=document.getElementById("count")
+
+  btn.addEventListener("click",function(){
+    
+      liked=true;
+    btn.style.backgroundColor="green";
+   count.textContent=number(count.textContent)+1;
+   btn.disabled=true;
+
+  })
+</script>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Info</title>
+  <style>
+    table { border-collapse: collapse; width: 60%; margin-top: 20px; }
+    th, td { border: 1px solid #333; padding: 8px; text-align: center; }
+    th { background-color: #eee; }
+    .pass { background-color: #c8f7c5; }       /* light green */
+    .fail { background-color: #f7c5c5; }       /* light red */
+    .topper { font-weight: bold; color: darkblue; }
+  </style>
+</head>
+<body>
+  <h1>Student List</h1>
+  <button id="showBtn">Show Students</button>
+  <div id="output"></div>
+
+  <script>
+    let students = [
+      { name: "Arun", rollNo: 1, marks: 85 },
+      { name: "Bala", rollNo: 2, marks: 35 },
+      { name: "Chitra", rollNo: 3, marks: 70 },
+      { name: "Deepak", rollNo: 4, marks: 90 },
+      { name: "Esha", rollNo: 5, marks: 50 }
+    ];
+
+    document.getElementById("showBtn").addEventListener("click", function() {
+      let output = document.getElementById("output");
+
+      // Calculate average
+      let total = students.reduce((sum, s) => sum + s.marks, 0);
+      let avg = total / students.length;
+
+      // Count pass/fail
+      let passed = students.filter(s => s.marks >= 40).length;
+      let failed = students.length - passed;
+
+      // Create table
+      let html = `<table>
+                    <tr>
+                      <th>Roll No</th>
+                      <th>Name</th>
+                      <th>Marks</th>
+                    </tr>`;
+
+      students.forEach(s => {
+        let cls = s.marks >= 40 ? "pass" : "fail";
+        let topper = s.marks > 80 ? "topper" : "";
+        html += `<tr class="${cls} ${topper}">
+                  <td>${s.rollNo}</td>
+                  <td>${s.name}</td>
+                  <td>${s.marks}</td>
+                </tr>`;
+      });
+
+      html += `</table>
+               <p>Average Marks: ${avg}</p>
+               <p>Passed: ${passed} | Failed: ${failed}</p>`;
+
+      output.innerHTML = html;
+    });
+  </script>
+</body>
+</html>
+
+

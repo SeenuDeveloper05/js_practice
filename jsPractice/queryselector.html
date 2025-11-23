@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Query</title>
+</head>
+<body>
+    <h1>Query Selector</h1>
+    <ul>
+    <li class="items">paragraph 1</li>
+    <li class="items">paragraph 2</li>
+    <li class="items">paragraph 3</li>
+    <li class="items">paragraph 4</li>
+    </ul>
+
+</body>
+<script>
+/*     document.querySelector('li').style.backgroundColor='red'; */
+    const listitems=document.querySelectorAll('.items');
+    for( let i=0;i<listitems.length;i++){
+        listitems[i].style.backgroundColor='red';
+    }
+    console.log(listitems)
+</script>
+</html>

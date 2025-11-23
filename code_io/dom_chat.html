@@ -1,0 +1,59 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>Dom</title>
+</head>
+<body>
+    <h2 id="name">Hello Dom</h2>
+    <button id="btn">Click Me</button>
+</body>
+<script>
+    let h2=document.getElementById('name');
+    let btn=document.getElementById('btn');
+
+    btn.addEventListener("click",function(){
+        h2.textContent="button clicked"
+    })
+</script>
+</html> -->
+
+<!--  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom 2</title>
+</head>
+<body>
+    <ul id="list"></ul>
+    <button id="btn">Add Item</button>
+    <button id="del">delete</button>
+
+<script>
+    let list=document.getElementById('list');
+    let button=document.getElementById('btn');
+    let del= document.getElementById('del')
+      let count=1;
+    button.addEventListener("click",function(){
+        let li=document.createElement('li');
+        li.textContent="New Item"+ count++;
+        
+         del.addEventListener("click",function(){
+       li.remove();
+    });
+    
+   li.appendChild(del)
+   list.appendChild(li);
+    })
+
+    del.addEventListener("click",function(){
+       li.remove();
+    })
+
+</script>
+</body>
+</html>  -->
+
+

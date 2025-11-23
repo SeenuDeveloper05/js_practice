@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom</title>
+    <link rel="stylesheet" href="dom.css">
+</head>
+<body>
+    <div class="container">
+        <h1 id="main-head">top 5 IT companies</h1>
+        <ul>
+            <li class="list-items">Cognizant</li>
+            <li class="list-items"> Zoho</li>
+            <li class="list-items">Netflix</li>
+            <li class="list-items">google</li>
+            <li class="list-items">Amazon</li>
+        </ul>
+    </div>
+
+      <div class="container">
+        <h1 id="main-head">top 5 IT companies</h1>
+        <ul>
+            <li class="list-items">Cognizant</li>
+            <li class="list-items"> Zoho</li>
+            <li class="list-items">Netflix</li>
+            <li class="list-items">google</li>
+            <li class="list-items">Amazon</li>
+        </ul>
+    </div>
+</body>
+<script>
+    const title=document.getElementById('main-head');
+    console.log(title);
+
+    const title1=document.getElementsByClassName('list-items');
+    console.log(title1)
+
+    const title2=document.getElementsByTagName('li');
+    console.log(title2)
+
+    const title3=document.querySelector('div');
+    console.log(title3);
+     
+    const title4=document.querySelectorAll('div');
+    console.log(title4)
+</script>
+</html>
+<!-- 
+a qureySelector means returns the  matches
+with the style
+-->

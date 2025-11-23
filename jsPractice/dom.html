@@ -1,0 +1,45 @@
+<!-- 
+ dom method
+ dom methods meanns which is used to perform an action or an event on the html element
+ getElementById
+ getElementsByTagName
+ getElementsByClassName
+ document.queryselector
+  document.querySelectorAll
+  doc.getElem
+
+  .innerHtml is a property which is used to get or change the content of the html element
+ 
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="head">Hello Javascript</h1>
+    <p id="para">Array</p>
+    <h2>tag name zero position</h2>
+    <h2>tag name first index</h2>
+    <h2>tag name second index</h2>
+ <script>
+let message='Hello World';
+document.getElementById('head').innerHTML=message;
+
+
+let element=document.getElementById('para');
+console.log(element.textContent)
+element.textContent +='methods'
+
+let heading=document.getElementsByTagName('h2')
+console.log(heading[0])
+console.log(heading[1])
+console.log(heading[2])
+heading.style.backgroundColor='green';
+console.log(heading[0])  
+
+</script>
+</body>
+</html>

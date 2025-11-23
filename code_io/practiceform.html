@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form validation</title>
+</head>
+<!-- <script>
+    function validform(){
+  var name=document.myform.name.value
+  var password=document.myform.password.value
+  var phnumber=document.myform.phnumber.value
+
+  if(name==null || name==''){
+    alert('name should not be empty');
+    return false
+  }
+  else if(password.length<8){
+       alert('password must be above 8 characters');
+       return false
+  }
+  else if(phnumber.length<=9){
+    alert('phone number must be 10 numbers');
+    return false
+  }
+  else{
+    alert('valid form')
+    return true
+  }
+ }
+</script>
+<body>
+    <form  name="myform" method="post">
+     <label for="">Name:</label>
+     <input type="text" name="name"> <br> <br>
+     <label for="">Password:</label>
+     <input type="password" name="password" > <br><br>
+     <label for="">Phone Number:</label>
+     <input type="number" name="phnumber">
+     <input type="button" onclick="validform()" value="submit">
+
+    </form>    
+</body> -->
+<body>
+  <form id="myForm">
+    Name: <input type="text" id="name"><br>
+    Age: <input type="number" id="age"><br>
+    <button type="button" id="btn">Submit</button>
+  </form>
+
+ 
+
+  <script>
+    let btn = document.getElementById("btn");
+    let list = document.getElementById("list");
+
+    btn.addEventListener("click", function () {
+      let name = document.getElementById("name").value;
+      let age = document.getElementById("age").value;
+
+      if (name === "" || age === "") {
+        alert("Please fill all fields");
+      } else {
+        let ul=document.createElement('ul')
+        let li = document.createElement("li");
+        li.textContent = `Name: ${name}, Age: ${age}`;
+        ul.appendChild(li);
+
+      document.body.appendChild(ul)
+        document.getElementById("name").value = "";
+        document.getElementById("age").value = "";
+      }
+    });
+  </script>
+</body>
+</html>

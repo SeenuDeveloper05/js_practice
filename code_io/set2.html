@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Button Hover JS</title>
+  <style>
+    #myBtn {
+      padding: 10px 20px;
+      background-color: blue;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <button id="myBtn">Hover Me</button>
+
+  <script>
+    let btn = document.getElementById("myBtn");
+
+    // mouse enter (hover start)
+    btn.addEventListener("mouseover", function() {
+      btn.style.backgroundColor = "red"; // change color
+    });
+
+    // mouse leave (hover end)
+    btn.addEventListener("mouseout", function() {
+      btn.style.backgroundColor = "blue"; // back to original
+    });
+  </script>
+</body>
+</html>

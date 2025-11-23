@@ -1,0 +1,99 @@
+<!-- //oops
+//object oriented programing language
+/* 
+oject-car
+properties and value
+javascript language csripting language
+oops principel:
+class and object
+
+class means it is the internal data model referance of itself
+rules:
+class keyword must be thier following to that class name must be in captalize,for one class we can able to create a multiple objects
+
+object:
+object means reference of the class
+var classname=new object name
+new keyword instance of a object
+this keyword represents the owner of the object
+
+constructor function is the default function
+which is always represents the object
+*/ -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Student detail</h1>
+    <div id="head">
+
+    </div>
+<!--     <script>
+    class Student{
+    constructor(id,name,city,email){
+        this.id=id;
+        this.name=name;
+        this.city=city;
+        this.email=email;
+    }
+    display(){
+      document.write('my stdid:'+' '+this.id+' '+'my stdname:'+' '+this.name+' '+'stdcity:'+' '+this.city+' '+'stdemailid:'+' '+this.email+' ')
+       
+    }
+}
+    var obj1= new Student(12,'seenu','chennai','seen@gamil.com');
+    var obj2= new Student(14,'kanees','kkdi','kalathi@gamil.com');
+    var obj3= new Student(10,'kalathi','chennai','kaeen@gamil.com');
+    var obj4= new Student(12,'ramya','chennai','seen@gamil.com');
+    obj1.display()
+    obj2.display()
+    obj3.display()
+    obj4.display()
+</script> -->
+<!-- <script>
+    class Employee{
+
+        constructor(name,domain,salary){
+              this.name=name;
+              this.domain=domain;
+              this.salary=salary;
+        }
+        display(){
+             document.write('employeeName'+' '+ this.name+' ')
+             document.write('employeeDomain'+ ' '+this.domain+' ')
+             document.write('employeeSalary'+ ' '+this.salary+' ')
+        }
+    }
+    let obj1= new Employee('SEENU','FullStack',30000)
+    let obj2= new Employee('KANEES','MernStack',50000)
+    let obj3= new Employee('Kalathi','Desinging',60000)
+    obj1.display()
+    obj2.display()
+    obj3.display()
+</script> -->
+</body>
+<script>
+    class Student{
+       constructor(name,age,dept){
+        this.name=name;
+        this.age=age;
+        this.dept=dept;
+       } 
+       display(){
+       /*  console.log("Name:"+this.name);
+        console.log("Age:"+this.age);
+        console.log("Dept:"+this.dept); */
+        return `Name:${this.name} <br> Age:${this.age} <br> Dept:${this.dept} <br>`
+       }
+    }
+    let s1= new Student("Seenu",21,"IT")
+    let s2= new Student("kalathi",22,"Mech")
+    document.getElementById('head').innerHTML=s1.display()+s2.display()
+  
+</script>
+
+</html>

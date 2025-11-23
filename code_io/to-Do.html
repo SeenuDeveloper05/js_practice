@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-do List</title>
+</head>
+<body>
+    <form action="" id="myname">
+        <label for="">Name:</label>
+        <input type="text" id="name"> <br> <br>
+        <label for="">Age:</label>
+        <input type="number" id="age"> <br> <br>
+        <button id="btn" type="button">submit</button>
+    </form>
+    <ul id="list"></ul>
+
+    <script>
+     let ul=document.getElementById('list');
+     let btn=document.getElementById('btn');
+     btn.addEventListener("click",function(){
+        let name=document.getElementById('name').value;
+        let age=document.getElementById('age').value;
+        if(name==""||age==""){
+            alert('fill this form and submit')
+        }
+        else{
+            let li=document.createElement('li');
+            let del= document.createElement('button')
+            del.textContent="delete"
+            li.textContent=`Name:${name},Age:${age}`
+            ul.appendChild(li)
+            del.addEventListener("click",function(){
+                li.remove();
+            })
+            li.appendChild(del)
+
+        document.getElementById('name').value="";
+       document.getElementById('age').value="";
+        }
+     }) 
+    </script>
+</body>
+
+</html>

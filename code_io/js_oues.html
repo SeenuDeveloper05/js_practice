@@ -1,0 +1,69 @@
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Show/Hide Example</title>
+  <style>
+
+  </style>
+</head>
+<body>
+  <button id="toggleBtn">Show/Hide Section</button>
+
+  <div id="mySection">
+    <p>This is a hidden section!</p>
+    
+  </div>
+
+  <script>
+    let btn = document.getElementById("toggleBtn");
+    let section = document.getElementById("mySection");
+    section.style.display="none";
+    btn.addEventListener("click", function() {
+      if (section.style.display === "none" || section.style.display === "") {
+        section.style.display = "block";  // show
+      } else {
+        section.style.display = "none";   // hide
+      }
+    });
+  </script>
+</body>
+</html> 
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Card Example</title>
+  <style>
+    .card {
+      width: 200px;
+      padding: 20px;
+      border: 1px solid #ccc;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="card" id="myCard">
+    <p>Product Name</p>
+    <button id="cartBtn" onclick="addToCart()">Add to Cart</button>
+  </div>
+
+  <script>
+    function addToCart() {
+      let card = document.getElementById("myCard");
+      let btn = document.getElementById("cartBtn");
+
+      card.style.backgroundColor = "green";   // 1. bg color change
+      btn.textContent = "Added to Cart";      // 2. button text change
+      btn.disabled = true;                    // 3. disable button
+    }
+  </script>
+</body>
+</html> 
+
+
+
+

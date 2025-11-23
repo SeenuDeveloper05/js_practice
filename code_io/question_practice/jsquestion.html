@@ -1,0 +1,74 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Type</title>
+</head>
+<body>
+    <button id="btn">Click Me</button>
+
+    <section id="section">
+        <p>my name is seenu</p>
+    </section>
+</body>
+<script>
+    let btn=document.getElementById("btn");
+    let section=document.getElementById("section");
+    section.style.display="none";
+    btn.addEventListener("click",function(){
+
+    if(section.style.display==="none" || section.style.display===""){
+          section.style.display="block";
+    }
+    else{
+        section.style.display="none";
+    }
+
+       })
+</script>
+</html>  
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .card {
+            background-color: antiquewhite;
+            padding: 10px;
+            width: 150px;
+            height: 80px;
+            margin: auto;
+            text-align: center;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="card" id="mycard">
+        <p>Product Name</p>
+        <button id="btn">Add to cart</button>
+    </div>
+
+    <script>
+    document.addEventListener("DOMContentLoaded", function() {
+     let mycard = document.getElementById("mycard");
+     let btn = document.getElementById("btn");
+
+  btn.addEventListener("click", function() {
+    mycard.style.backgroundColor = "green";
+    btn.textContent = "Added to cart";
+    btn.disabled = true;
+  });
+});
+    </script> 
+</body>
+</html> -->
+
+
+
+
+

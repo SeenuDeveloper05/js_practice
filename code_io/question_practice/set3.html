@@ -1,0 +1,132 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>From</title>
+</head>
+<body>
+    <label for="">Email</label>
+    <input type="text" id="name"><br> <br>
+    <button type="submit" id="btn" onclick="card()">Submit</button>
+</body>
+<script>
+    function card(){
+       let name=document.getElementById("name").value
+       let button=document.getElementById("btn").value
+      
+       if(name===null || !name.includes("@")||!name.includes(".")){
+        alert(" enter your correct email (format:abcd@gmail.com)");
+        return false;
+       }
+       else{
+        alert("succefully submited");
+        
+       }
+   }
+</script>
+</html> -->
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Opacity Example</title>
+   <style>
+    .opc{
+        opacity: 0.5;
+    }
+   </style>
+</head>
+<body>
+    <div>
+        <p id="para" class="opc">I am Seenu</p>
+    </div>
+    <button id="btn">Click Me</button>
+
+    <script>
+        let para = document.getElementById("para");
+        let btn = document.getElementById("btn");
+           para.style.display="none"
+        // Initially show the para (no need to hide)
+        btn.addEventListener("click", function() {
+            para.style.display="block"
+            para.classList.toggle("opc") // reduce opacity to 50%
+        });
+    </script>
+</body>
+</html> -->
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toggle Class Example</title>
+  <style>
+    .highlight {
+      color: red;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <p id="para">Hello Seenu!</p>
+  <button id="btn">Click Me</button>
+
+  <script>
+    let para = document.getElementById("para");
+    let btn = document.getElementById("btn");
+
+    btn.addEventListener("click", function() {
+      para.classList.toggle("highlight");
+    });
+  </script>
+</body>
+</html> -->
+
+
+ <!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="btn">click me</button>
+
+<script>
+    let btn=document.getElementById("btn");
+
+    btn.addEventListener("click",function(){
+        alert("The button is clicked");
+       
+    }) 
+</script>
+</body>
+</html>  -->
+
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ </head>
+ <body>
+    <button id="btn">like</button>
+    <script>
+        let btn=document.getElementById("btn");
+        let count=0;
+        btn.addEventListener("click",function(){
+            btn.style.backgroundColor="green";
+            let para=document.createElement("p");
+            para.textContent=++count;
+            document.body.appendChild(para);
+        })
+    </script>
+ </body>
+ </html>
+

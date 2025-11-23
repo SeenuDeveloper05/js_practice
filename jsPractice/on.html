@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+   /*  let name='';
+    while(name==''){
+        name=prompt('enter the string')
+        console.log(`name ${name}`);
+    } */
+ /*  let food='';
+  while(food !=='s'){
+    food=prompt("enter your fav food");
+    console.log(`food name ${food}`)
+  } */
+
+/* function Student(name,age,id){
+  console.log('name'+'-'+name)
+    console.log('age'+'-'+age)
+      console.log('id'+'-'+id)
+}
+Student('seenu',21,'ec123')
+Student('kanees',19,'ec124') */
+</script>
+<body>  
+    <!-- <button onclick="alert('Button Clicked!')">Click Me</button>
+
+    <form onsubmit="alert('submitted')">
+        <label for="">name:</label>
+        <input type="text">
+        <button type="submit">submit</button> 
+    </form>-->
+  <button onclick="demo()" id="click">click me</button>
+</body>
+<script>
+  let count=0;
+  function demo(){
+    count++; 
+    let para = document.createElement('p'); 
+    para.innerHTML = count; 
+    document.body.appendChild(para); 
+  }
+</script>
+</html>
+   

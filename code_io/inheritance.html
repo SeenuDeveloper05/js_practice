@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Showroom</h1>
+    <div id="output"> </div>
+</body>
+<script>
+    class Vehical{
+        constructor(type){
+            this.type=type;
+        }
+        display(){
+              return`This is a type:${this.type} <br>`
+        }
+    }
+    class Car extends Vehical{
+        constructor(type,brand){
+            super(type);
+            this.brand=brand;
+        }
+        showcar(){
+            return`This is a Brand:${this.brand}`
+        }
+    }
+    let c1=new Car("Car","BMW")
+   document.getElementById('output').innerHTML=c1.display()+c1.showcar()
+</script>
+</html>

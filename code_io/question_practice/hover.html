@@ -1,0 +1,80 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      .bu{
+        background-color: aqua;
+      }
+    </style>
+</head>
+<body>
+    <button class="bu" id="hbtn">Hover</button>
+</body>
+<script>
+    let hbtn= document.getElementById("hbtn");
+    hbtn.addEventListener("mouseover",function(){
+        hbtn.style.backgroundColor="green";
+    });
+        hbtn.addEventListener("mouseout",function(){
+        hbtn.style.backgroundColor="aqua";
+    });
+</script>
+</html> -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Toggle Example</title>
+</head>
+<body>
+    <p id="para">I am Seenu</p>
+    <button id="btn">Toggle Paragraph</button>
+
+    <script>
+        let para = document.getElementById("para");
+        let btn = document.getElementById("btn");
+           para.style.display === "none"
+        btn.addEventListener("click", function() {
+            // If paragraph is visible, hide it; otherwise show it
+            if (para.style.display === "none") {
+                para.style.display = "block";
+            } else {
+                para.style.display = "none";
+            }
+        });
+    </script>
+</body>
+</html>
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Opacity Example</title>
+   <style>
+    .opc{
+        opacity: 0.5;
+    }
+   </style>
+</head>
+<body>
+    <div>
+        <p id="para" class="opc">I am Seenu</p>
+    </div>
+    <button id="btn">Click Me</button>
+
+    <script>
+        let para = document.getElementById("para");
+        let btn = document.getElementById("btn");
+           para.style.display="none"
+        // Initially show the para (no need to hide)
+        btn.addEventListener("click", function() {
+            para.style.display="block"
+            para.classList.toggle("opc") // reduce opacity to 50%
+        });
+    </script>
+</body>
+</html> -->
+

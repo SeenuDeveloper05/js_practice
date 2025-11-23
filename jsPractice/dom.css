@@ -1,0 +1,36 @@
+body{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+.container{
+            background-color: lightgrey;
+            color: black;
+            width: 500px;
+            height: 300;
+            padding: 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            border-radius: 10px;
+
+        }
+        ul{
+            display: flex;
+            flex-direction: column;
+            width: 100;
+            
+            gap: 10px;
+        }
+.list-items{
+    background-color: aliceblue;
+    width: 400px;
+    height: 40px;
+    border-radius: 10px;
+    sha
+}
+    

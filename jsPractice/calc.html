@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+<style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 150px;
+}
+.container{
+    background-color: lightgrey;
+    height: 500px;
+    width: 400px;
+    padding: 20px;
+    border: 1px solid black;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.input{
+    margin-top: 40px;
+    width: 300px;
+    height: 40px;
+
+}
+.btn{
+    margin-left: 30px;
+    margin-top: 20px;
+    width: 50px;
+    height: 40px;
+}
+
+</style>
+
+</head>
+<body>
+   
+    <div class="container">
+         <h1>calculator</h1>
+    <div >
+        <input type="number" class="input" id="display">
+    </div>
+    <div>
+        <input type="button"onclick="addvalue('1')" value="1" class="btn">
+        <input type="button"onclick="addvalue('2')" value="2" class="btn">
+        <input type="button"onclick="addvalue('3')" value="3" class="btn">
+        <input type="button"onclick="addvalue('4')" value="4" class="btn">
+        <input type="button"onclick="addvalue('5')" value="5" class="btn">
+        <input type="button"onclick="addvalue('6')" value="6" class="btn">
+        <input type="button"onclick="addvalue('7')" value="7" class="btn">
+        <input type="button"onclick="addvalue('8')" value="8" class="btn">
+        <input type="button"onclick="addvalue('9')" value="9" class="btn">
+        <input type="button"onclick="addvalue('0')" value="0" class="btn">
+        <input type="button"onclick="addvalue('+')" value="+" class="btn">
+        <input type="button"onclick="addvalue('-')" value="-" class="btn">
+        <input type="button"onclick="addvalue('*')" value="*" class="btn">
+        <input type="button"onclick="addvalue('/')" value="/" class="btn">
+        <input type="button"onclick="addvalue('%')" value="%" class="btn">
+        <input type="button"onclick="calculate()" value="submit" class="btn">
+        <input type="button"onclick="clear()" value="c" class="btn">
+
+
+    </div>
+    </div>
+</body>
+<script>
+ let display= document.getElementById('display')
+
+ function addvalue(val){
+  display.value+=val;
+ }
+ function clear(){
+    display.value = "";
+ }
+ function calculate(){
+    display.value=eval(display.value);
+ }
+</script>
+</html>

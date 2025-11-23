@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add to cart</title>
+</head>
+<body>
+    <h1 class="a">sirst heading</h1>
+    <p class="a">same name</p>
+    <div class="a">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptatem nemo placeat dolores tenetur cupiditate 
+        aspernatur porro cum perspiciatis expedita cumque consequatur, nisi 
+        minima mollitia modi alias aut voluptatibus libero neque.</div>
+    
+</body>
+<script>
+let sum=0;
+
+while(true){
+  let product=prompt('enter your product name')
+  if(product==null||product=='exit'){
+    break;
+  }
+  let price=prompt('price of the product')
+
+ price=Number(price);
+
+ if(!isNaN(price)){
+  sum+=price
+  console.log('product Name:'+ product+'|price:'+price);
+  console.log('current price'+ price);
+ }
+ else{
+     console.log('Invalid detail')
+ }
+}
+ console.log("final price:"+sum);
+</script>
+</html>

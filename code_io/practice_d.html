@@ -1,0 +1,60 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body id="body">
+  <p id="msg">Old Text</p>
+  <button id="btn">Click Me</button>
+</body>
+<script>
+   let p=document.getElementById('msg');
+   let button=document.getElementById('btn')
+    let body= document.getElementById("body")
+       let dark=false;
+   button.addEventListener("click",function(){
+
+    if(!dark){
+   p.textContent="“Welcome back to JS!”";
+    p.style.color="red";
+     body.style.backgroundColor="black"
+     dark=true;
+    }
+  else{
+   p.textContent="“Welcome back to JS!”";
+    p.style.color="black";
+     body.style.backgroundColor="white"
+     dark=false;
+   }
+   })
+
+</script>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dom</title>
+</head>
+<body>
+  <button id="btn">Click</button>
+
+<script>
+  let btn=document.getElementById('btn');
+
+  btn.addEventListener("click", function(){
+   
+     let p=document.createElement('p')
+     p.textContent="welcome to javaScript";
+     p.style.color="red";
+     p.style.fontSize="20px";
+     document.body.appendChild(p);
+  
+  
+  })
+</script>
+</body>
+</html>

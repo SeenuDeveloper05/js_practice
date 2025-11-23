@@ -1,0 +1,56 @@
+<!-- create a simple button that when we click
+changes the baackground of the body element to random color
+2.build a form with input button when the button is click dispaly 
+the value enter in the input field with the new div element of the page
+3.develope a simple calculator interface with 2 number and an operator diplayes the result when the claculator button click -->
+
+<!--  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body id="container">
+  
+            <button type="submit" onclick="color()">Submit</button>
+    
+</body>
+<script>
+      function color(){
+          let element=  document.getElementById('container')
+          element.style.backgroundColor="red";
+
+      }
+</script>
+</html> --> 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" name="myform">
+        <label for="" >Name</label>
+        <input type="text" name="name" id="user"> <br>
+        <label for="">Age</label>
+        <input type="text" name="age" id="userage"> <br>
+       <button type="button" onclick="showData()">submit</button>
+    </form>
+
+ <script>
+ function showData(){
+    let name=document.getElementById('user').value
+    
+    let age=document.getElementById('userage').value
+
+     let para=document.createElement('p')
+  para.innerHTML="Name:"+name+"<br>Age:"+ age;
+  document.body.appendChild(para)
+    }
+ </script>
+</body> 
+</html> 

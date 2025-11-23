@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom</title>
+</head>
+<body>
+    <h2 id="count">0</h2>
+    <button id="inc">Increment</button>
+    <button id="dec">Decrement</button>
+</body>
+<script>
+    let count=0;
+    let h2=document.getElementById('count');
+    let increment=document.getElementById('inc');
+    let Decrement=document.getElementById('dec');
+ 
+    increment.addEventListener("click",function(){
+        count++;
+        h2.textContent=count;
+    })
+
+     Decrement.addEventListener("click",function(){
+       count--;
+        h2.textContent= count;
+    })
+
+</script>
+</html>
